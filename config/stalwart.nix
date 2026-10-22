@@ -3,6 +3,7 @@
 {
   services.stalwart = {
     enable = true;
+    stateVersion = config.system.stateVersion;
     openFirewall = false;
 
     settings = {
