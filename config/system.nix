@@ -13,8 +13,6 @@
   system.autoUpgrade.enable = true;
   system.autoUpgrade.allowReboot = true;
 
-  nixpkgs.config.allowUnfree = true;
-
   programs.nix-ld.enable = true;
   programs.nix-ld.libraries = with pkgs; [ stdenv.cc.cc.lib zlib openssl ];
 
@@ -25,7 +23,7 @@
 
   environment = {
     systemPackages = with pkgs; [
-      vim wget git wireguard-tools sqlite netcat dig gnupg pinentry-curses claude-code
+      vim wget git wireguard-tools sqlite netcat dig gnupg pinentry-curses
     ];
   };
 
