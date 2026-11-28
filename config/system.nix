@@ -13,6 +13,8 @@
   system.autoUpgrade.enable = true;
   system.autoUpgrade.allowReboot = true;
 
+  nixpkgs.config.allowUnfree = true;
+
   nix.gc.automatic = true;
   nix.gc.dates = "weekly";
 
@@ -20,7 +22,7 @@
 
   environment = {
     systemPackages = with pkgs; [
-      vim wget git wireguard-tools sqlite netcat dig gnupg pinentry-curses
+      vim wget git wireguard-tools sqlite netcat dig gnupg pinentry-curses claude-code
     ];
   };
 
