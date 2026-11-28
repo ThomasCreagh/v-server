@@ -15,6 +15,9 @@
 
   nixpkgs.config.allowUnfree = true;
 
+  programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = with pkgs; [ stdenv.cc.cc.lib zlib openssl ];
+
   nix.gc.automatic = true;
   nix.gc.dates = "weekly";
 
