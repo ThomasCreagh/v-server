@@ -37,6 +37,7 @@
         locations."/" = {
           root = "/var/www/0x74.net";
         };
+        locations."~ /\\.git".return = "404";
         extraConfig = ''
           add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" always;
           add_header X-Frame-Options "DENY" always;
@@ -52,6 +53,7 @@
         locations."/" = {
           root = "/var/www/thomascreagh.com";
         };
+        locations."~ /\\.git".return = "404";
         extraConfig = ''
           #add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" always;
           add_header X-Frame-Options "DENY" always;

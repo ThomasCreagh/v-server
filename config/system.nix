@@ -12,6 +12,9 @@
 
   system.autoUpgrade.enable = true;
   system.autoUpgrade.allowReboot = true;
+  # update the pinned inputs, otherwise the upgrade just rebuilds the same flake.lock
+  system.autoUpgrade.flake = "/etc/nixos";
+  system.autoUpgrade.flags = [ "--update-input" "nixpkgs" "--update-input" "agenix" ];
 
   programs.nix-ld.enable = true;
   programs.nix-ld.libraries = with pkgs; [ stdenv.cc.cc.lib zlib openssl ];

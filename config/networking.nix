@@ -21,12 +21,15 @@
       587   # email
       993   # email
       7777  # terraria
-      53    # systemd.resolve
     ];
     allowedUDPPorts = [
       51820 # wireguard
-      53    # systemd.resolve
     ];
+    # systemd.resolve, only for h-server over the tunnel
+    interfaces.wg0 = {
+      allowedTCPPorts = [ 53 ];
+      allowedUDPPorts = [ 53 ];
+    };
   };
 
   networking.nat = {
