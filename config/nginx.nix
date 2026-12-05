@@ -81,7 +81,7 @@
         forceSSL = true;
         enableACME = true;
         locations."/" = {
-          proxyPass = "http://192.168.26.7:3000";
+          proxyPass = "http://192.168.26.7:8091";
           proxyWebsockets = true;
         };
       };

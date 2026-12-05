@@ -19,6 +19,7 @@
         ./config/networking.nix
         ./config/nginx.nix
         ./config/thomascreagh.com.nix
+        ./config/gatus.nix
         agenix.nixosModules.default
       ];
     };

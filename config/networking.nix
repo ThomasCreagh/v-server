@@ -20,7 +20,7 @@
       465   # email
       587   # email
       993   # email
-      7777  # terraria
+      25565 # minecraft
     ];
     allowedUDPPorts = [
       51820 # wireguard
@@ -38,7 +38,7 @@
     internalInterfaces = [ "wg0" ];
     internalIPs = [ "192.168.26.0/24" ];
     forwardPorts = [
-      { sourcePort = 7777; destination = "192.168.26.7:7777"; proto = "tcp"; }
+      { sourcePort = 25565; destination = "192.168.26.7:25565"; proto = "tcp"; }
     ];
   };
 

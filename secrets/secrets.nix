@@ -3,4 +3,5 @@ let
 in {
   "secrets/stalwartAdmin.age".publicKeys = [ vServer ];
   "secrets/wireguard.age".publicKeys = [ vServer ];
+  "secrets/monitor-smtp.age".publicKeys = [ vServer ];
 }

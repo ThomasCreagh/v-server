@@ -32,6 +32,7 @@
 
   services.openssh.enable = true;
   services.openssh.settings.PasswordAuthentication = false;
+  services.openssh.settings.KbdInteractiveAuthentication = false;
   users.users.root.openssh.authorizedKeys.keys = [
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIENbTFvT06FmDkvIoYiBsI7nD5fvDIIGD+Zkug55k6Hu 1mn8wx5y@3rktz5yu0ubrq9b6.org"
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBKUsMGTeX/YQVQfzfo6/+mSHfA/OxFlAoaZZ2ZucgXQ vps key"
