@@ -20,6 +20,7 @@
         ./config/nginx.nix
         ./config/thomascreagh.com.nix
         ./config/gatus.nix
+        ./config/beszel.nix
         agenix.nixosModules.default
       ];
     };
