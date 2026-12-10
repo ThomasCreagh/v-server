@@ -50,6 +50,7 @@ in {
         (site "h-server" "jellyfin" "https://jellyfin.0x74.net/health" 200)
         (site "h-server" "radicale" "https://rad.0x74.net/.web/" 200)
         (site "h-server" "webdav" "https://dav.0x74.net/" 401)
+        (site "h-server" "opencloud" "https://files.0x74.net/status.php" 200)
         (site "h-server" "beszel" "https://monitor.0x74.net/" 200)
         (tcp "h-server" "tunnel (ssh)" "192.168.26.7:22")
         (tcp "h-server" "minecraft" "192.168.26.7:25565")

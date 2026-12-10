@@ -116,6 +116,21 @@
           proxyWebsockets = true;
         };
       };
+      "files.0x74.net" = {
+        forceSSL = true;
+        enableACME = true;
+        locations."/" = {
+          proxyPass = "http://192.168.26.7:9200";
+          proxyWebsockets = true;
+          extraConfig = ''
+            client_max_body_size 0;
+            proxy_request_buffering off;
+            proxy_buffering off;
+            proxy_read_timeout   600s;
+            proxy_send_timeout   600s;
+          '';
+        };
+      };
       "dav.0x74.net" = {
         forceSSL = true;
         enableACME = true;

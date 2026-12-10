@@ -21,6 +21,7 @@
         ./config/thomascreagh.com.nix
         ./config/gatus.nix
         ./config/beszel.nix
+        ./config/backup.nix
         agenix.nixosModules.default
       ];
     };
